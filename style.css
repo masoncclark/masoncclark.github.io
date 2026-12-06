@@ -183,3 +183,55 @@ transform: translateY(3px);
     gap: var(--medium);
     margin-top: 30px;
 }
+/* section 2  */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medium);
+}
+.card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+.card h3, .card p {
+    padding: 0 var(--medium);
+}
+.card p {
+    padding-bottom: var(--medium);
+}
+/* start section 3 */
+.cars {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medium)
+}
+.car {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: var(--navy);
+    border: 1px solid var(--orange);
+}
+.car img {
+    transition: transform 0.4s;
+}
+.car:hover img {
+    transform: scale(1.1);
+}
+.car figcaption {
+    padding: var(--small) var(--medium);
+    font-weight: bold;
+    color: var(--orange);
+}
+/* start section 4 */

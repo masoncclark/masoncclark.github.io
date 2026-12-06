@@ -1,26 +1,28 @@
-
 :root {
-  --navy: #0b1d33;
-  --cream: #fdf6e3;
-  --sand: #f1e4c3;
-  --orange: #f26b2a;
-  --dark-orange: #b3410e;
-  --white: #ffffff;
-  --text: #1d2733;
+    --navy: #0b1d33;
+    --cream: #fdf6e3;
+    --sand: #f1e4c3;
+    --orange: #f26b2a;
+    --dark-orange: #b3410e;
+    --white: #ffffff;
+    --text: #1d2733;
 
-  --heading-font: "Bebas Neue", Arial, sans-serif;
-  --body-font: "Open Sans", Arial, sans-serif;
-  --small: 10px;
-  --medium: 20px;
-  --large: 60px;
-}
-*{box-sizing: border-box;
+    --heading-font: "Bebas Neue", Arial, sans-serif;
+    --body-font: "Open Sans", Arial, sans-serif;
+    --small: 10px;
+    --medium: 20px;
+    --large: 60px;
 }
 
-html{scroll-behavior: smooth;
+* {
+    box-sizing: border-box;
 }
 
-body{
+html {
+    scroll-behavior: smooth;
+}
+
+body {
     margin: 0;
     font-family: var(--body-font);
     line-height: 1.6;
@@ -28,7 +30,8 @@ body{
     background-color: var(--cream);
 }
 
-h1, h2{
+h1,
+h2 {
     font-family: var(--heading-font);
     font-weight: normal;
     letter-spacing: 1px;
@@ -40,22 +43,22 @@ h2 {
     margin-top: 0;
 }
 
-img{
+img {
     max-width: 100%;
     height: auto;
     display: block;
 }
 
-section{
+section {
     padding: var(--large) var(--medium)
 }
 
-.intro{
+.intro {
     max-width: 600px;
     margin-bottom: 40px;
 }
 
-.skip-link{
+.skip-link {
     position: absolute;
     top: -50px;
     left: 10px;
@@ -76,10 +79,10 @@ a:focus {
 
 /* buttons */
 
-.button{
+.button {
     display: inline-block;
-    background-color: var(--dark-orange);
-    color: var(--orange);
+    background-color: var(--orange);
+    color: var(--dark-orange);
     padding: 12px 24px;
     border: 2px solid var(--orange);
     border-radius: 30px;
@@ -88,15 +91,18 @@ a:focus {
     transition: all 0.3s;
 }
 
-.button:hover {background-color: var(--navy);
-color: var(--white);
-transform: translateY(3px);
+.button:hover {
+    background-color: var(--navy);
+    color: var(--white);
+    transform: translateY(3px);
 }
+
 .button-outline {
     background-color: transparent;
     color: var(--white);
     border-color: var(--white);
 }
+
 /* header */
 .site-header {
     position: sticky;
@@ -111,10 +117,11 @@ transform: translateY(3px);
 
 .logo {
     margin: 0;
-   font-family: var(--heading-font);
+    font-family: var(--heading-font);
     font-size: 2rem;
     color: var(--white);
 }
+
 .logo span {
     color: var(--orange);
 }
@@ -129,26 +136,32 @@ transform: translateY(3px);
     align-items: center;
     gap: 15px;
 }
+
 .site-header a {
     color: var(--white);
     text-decoration: none;
     font-weight: bold;
 }
+
 .site-header a:hover {
     color: var(--orange);
 }
+
 .nav-button {
     background-color: var(--orange);
     padding: 6px 16px;
     border-radius: 20px;
 }
+
 .site-header .nav-button {
     color: var(--navy);
 }
+
 .site-header .nav-button:hover {
     background-color: var(--white);
     color: var(--navy);
 }
+
 /* start hero and sections */
 
 .hero {
@@ -171,7 +184,7 @@ transform: translateY(3px);
     margin: 0 0 var(--medium);
 }
 
-.date{
+.date {
     color: var(--orange);
     font-weight: bold;
     text-transform: uppercase;
@@ -183,12 +196,14 @@ transform: translateY(3px);
     gap: var(--medium);
     margin-top: 30px;
 }
+
 /* section 2  */
 .card-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--medium);
 }
+
 .card {
     background-color: var(--white);
     border-radius: 10px;
@@ -199,12 +214,16 @@ transform: translateY(3px);
 .card:hover {
     transform: translateY(-8px);
 }
-.card h3, .card p {
+
+.card h3,
+.card p {
     padding: 0 var(--medium);
 }
+
 .card p {
     padding-bottom: var(--medium);
 }
+
 /* start section 3 */
 .cars {
     background-color: var(--navy);
@@ -216,6 +235,7 @@ transform: translateY(3px);
     grid-template-columns: 1fr;
     gap: var(--medium)
 }
+
 .car {
     margin: 0;
     overflow: hidden;
@@ -223,17 +243,21 @@ transform: translateY(3px);
     background-color: var(--navy);
     border: 1px solid var(--orange);
 }
+
 .car img {
     transition: transform 0.4s;
 }
+
 .car:hover img {
     transform: scale(1.05);
 }
+
 .car figcaption {
     padding: var(--small) var(--medium);
     font-weight: bold;
     color: var(--orange);
 }
+
 /* start section 4 */
 .schedule {
     background-color: var(--orange);
@@ -241,6 +265,7 @@ transform: translateY(3px);
     grid-template-columns: 1fr;
     gap: 40px;
 }
+
 .schedule-list {
     list-style: none;
     padding: 0;
@@ -255,6 +280,7 @@ transform: translateY(3px);
     border-radius: 10px;
     transition: transform 0.3s;
 }
+
 .schedule-list li:hover {
     transform: translateX(8px);
 }
@@ -263,6 +289,7 @@ transform: translateY(3px);
     margin-top: 0;
     color: var(--dark-orange);
 }
+
 /* start seection 5 */
 .visit {
     display: grid;
@@ -282,10 +309,12 @@ transform: translateY(3px);
 .tickets {
     text-align: center;
 }
+
 .tickets .intro {
     margin-left: auto;
     margin-right: auto;
 }
+
 .price-grid {
     background-color: var(--white);
     border: 2px solid var(--sand);
@@ -293,6 +322,7 @@ transform: translateY(3px);
     padding: 30px var(--medium);
     transition: transform 0.3s;
 }
+
 .price-card:hover {
     transform: scale(1.03);
 }
@@ -303,12 +333,86 @@ transform: translateY(3px);
     margin: 0;
     color: var(--dark-orange);
 }
+
 .featured {
     background-color: var(--navy);
     border-color: var(--orange);
     color: var(--white);
 }
+
 .featured .price {
     color: var(--orange);
 }
+
 /* start footer css */
+.site-footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: var(--medium);
+}
+
+/* animation from claude */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* tablet 600px */
+@media (min-width: 600px) {
+    .card-grid .car-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 4.5rem;
+    }
+}
+
+/* desktop 1000px up */
+@media (min-width: 1000px) {
+    section {
+        padding: 100px 10%;
+    }
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: var(--small) 10%;
+    }
+
+    .hero h1 {
+        font-size: 5.5rem;
+    }
+
+    .card-grid,
+    .price-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .schedule {
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+
+    .schedule-title {
+        position: static;
+        top: 100px;
+        padding: 10px;
+    }
+
+    .visit {
+        grid-template-columns: 1fr 1fr;
+    }
+}

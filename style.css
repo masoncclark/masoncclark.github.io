@@ -82,7 +82,7 @@ a:focus {
 .button {
     display: inline-block;
     background-color: var(--orange);
-    color: var(--dark-orange);
+    color: var(--text);
     padding: 12px 24px;
     border: 2px solid var(--orange);
     border-radius: 30px;

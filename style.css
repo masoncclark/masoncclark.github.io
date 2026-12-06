@@ -1,3 +1,4 @@
+
 :root {
   --navy: #0b1d33;
   --cream: #fdf6e3;
@@ -62,4 +63,69 @@ section{
     color: var(--navy);
     padding: var(--small);
     font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+a:focus {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+}
+
+/* buttons */
+
+.button{
+    display: inline-block;
+    background-color: var(--orange);
+    color: var(--orange);
+    padding: 12px 24px;
+    border: 2px solid var(--orange);
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.button:hover {background-color: var(--navy);
+color: var(--white);
+transform: translateY(3px);
+}
+.button-outline {
+    background-color: transparent;
+    color: var(--white);
+    border-color: var(--white);
+}
+/* header */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--navy);
+    padding: var(--small) var(--medium);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+   font-family: var(--heading-font);
+    font-size: 2rem;
+    color: var(--white);
+}
+.logo span {
+    color: var(--orange);
+}
+
+.site-header ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
 }

@@ -227,7 +227,7 @@ transform: translateY(3px);
     transition: transform 0.4s;
 }
 .car:hover img {
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
 .car figcaption {
     padding: var(--small) var(--medium);
@@ -235,3 +235,32 @@ transform: translateY(3px);
     color: var(--orange);
 }
 /* start section 4 */
+.schedule {
+    background-color: var(--orange);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+.schedule-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-left: 4px solid var(--dark-orange);
+}
+
+.schedule-list li {
+    background-color: var(--white);
+    margin: 0 0 var(--medium) var(--medium);
+    padding: var(--medium);
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.schedule-list li:hover {
+    transform: translateX(8px);
+}
+
+.schedule-list h3 {
+    margin-top: 0;
+    color: var(--dark-orange);
+}
+/* start seection 5 */

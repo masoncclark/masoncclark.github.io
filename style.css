@@ -78,7 +78,7 @@ a:focus {
 
 .button{
     display: inline-block;
-    background-color: var(--orange);
+    background-color: var(--dark-orange);
     color: var(--orange);
     padding: 12px 24px;
     border: 2px solid var(--orange);
@@ -128,4 +128,58 @@ transform: translateY(3px);
     justify-content: center;
     align-items: center;
     gap: 15px;
+}
+.site-header a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+.site-header a:hover {
+    color: var(--orange);
+}
+.nav-button {
+    background-color: var(--orange);
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+.site-header .nav-button {
+    color: var(--navy);
+}
+.site-header .nav-button:hover {
+    background-color: var(--white);
+    color: var(--navy);
+}
+/* start hero and sections */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    background-color: var(--navy);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    max-width: 650px;
+    animation: fadeIn 1.2s ease;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin: 0 0 var(--medium);
+}
+
+.date{
+    color: var(--orange);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--medium);
+    margin-top: 30px;
 }
